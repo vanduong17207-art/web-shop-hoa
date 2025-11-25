@@ -1,0 +1,229 @@
+/* Thiết lập Cơ bản & Font */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f3f9; /* Nền tím hoa oải hương nhạt */
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #f5e9f8; /* Màu header nhẹ nhàng */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    color: #880e4f; /* Màu hồng đậm/tím mận */
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #880e4f;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d81b60; /* Màu hồng rực hơn khi hover */
+    border-bottom: 2px solid #d81b60;
+}
+
+/* Phần Chung (Sections) */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #880e4f;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #f7f3f9;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #d81b60;
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d81b60;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #880e4f;
+    transform: translateY(-2px);
+}
+
+/* Products Section */
+.products {
+    background-color: white;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.product-item {
+    flex: 1 1 calc(33.333% - 20px); /* 3 cột trên desktop */
+    min-width: 280px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #fce4ec; /* Màu nền demo */
+}
+
+.product-item h3 {
+    font-size: 1.25em;
+    color: #d81b60;
+    margin-top: 5px;
+}
+
+.product-item .price {
+    display: block;
+    font-size: 1.5em;
+    color: #c2185b; /* Giá nổi bật */
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.add-to-cart {
+    background-color: #ffccbc; /* Màu nút nhẹ */
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #ff9800;
+    color: white;
+}
+
+/* Footer & Contact */
+footer {
+    background-color: #880e4f;
+    color: white;
+    padding: 30px 0;
+    font-size: 0.9em;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer a {
+    color: #ffecb3;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+address {
+    font-style: normal;
+    text-align: right;
+}
+
+/* Media Queries cho Responsive (Thiết bị di động) */
+@media (max-width: 768px) {
+    .product-grid {
+        justify-content: center;
+    }
+    .product-item {
+        flex: 1 1 100%; /* 1 cột trên di động */
+    }
+    header .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    address {
+        margin-top: 15px;
+        text-align: center;
+    }
+}
